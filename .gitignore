@@ -1,0 +1,10 @@
+.superpowers/
+build/
+bin/
+*.o
+*.obj
+*.exe
+*.app
+data/settings.json
+data/records.json
+
